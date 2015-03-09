@@ -1,1 +1,4 @@
-Welcome to the bloomyo wiki!
+Willkommen zum bloomyo wiki!
+
+
+
